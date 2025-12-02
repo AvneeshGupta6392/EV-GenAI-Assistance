@@ -15,7 +15,7 @@ const App = () => {
       ]);
     };
 
-    // ✅ Format chat for Gemini API
+    //  Format chat for Gemini API
     const formattedHistory = history.map(({ role, text }) => ({
       role,
       parts: [{ text }],
@@ -39,7 +39,7 @@ const App = () => {
         throw new Error(data.error?.message || "Something went wrong");
       }
 
-      // ✅ Correct Gemini response structure
+      // Correct Gemini response structure
       const apiResponseText =
         data.candidates?.[0]?.content?.parts?.[0]?.text?.trim() ||
         "Sorry, I didn’t get that.";
@@ -74,7 +74,7 @@ const App = () => {
             keyboard_arrow_down
           </button>
         </div>
-
+        
         {/* Body */}
         <div ref={chatBodyRef} className="chat-body">
           <div className="message bot-message">
